@@ -45,7 +45,7 @@
 
 #### Testing
 
-* [sidan-lab/vodka](https://github.com/sidan-lab/vodka) ⭐ 30 | 🐛 5 | 🌐 Gleam | 📅 2026-11-24 - Offer validation utils and similar to offchain code building experience framework for unit testing.
+* [sidan-lab/vodka](https://github.com/sidan-lab/vodka) ⭐ 30 | 🐛 5 | 🌐 Gleam | 📅 2026-11-28 - Offer validation utils and similar to offchain code building experience framework for unit testing.
 * [aiken-lang/fuzz](https://github.com/aiken-lang/fuzz) ⭐ 12 | 🐛 4 | 🌐 Aiken | 📅 2026-09-26 - For writing Fuzzers (a.k.a generators) for property-based testing in Aiken
 
 ## Dapps
@@ -87,7 +87,7 @@
 
 ## Tutorials/Examples
 
-* [MeshJS smart contracts collection](https://github.com/MeshJS/mesh/tree/main/packages/mesh-contract/src) ⭐ 273 | 🐛 83 | 🌐 TypeScript | 📅 2026-11-27 - A series of smart contracts  with full integration with MeshJS, offering code examples and explanations
+* [MeshJS smart contracts collection](https://github.com/MeshJS/mesh/tree/main/packages/mesh-contract/src) ⭐ 273 | 🐛 80 | 🌐 TypeScript | 📅 2026-11-28 - A series of smart contracts  with full integration with MeshJS, offering code examples and explanations
 * [Common Design Pattens](https://github.com/Anastasia-Labs/aiken-design-patterns) ⭐ 54 | 🐛 2 | 🌐 Aiken | 📅 2026-11-25 - A collection of tried and tested modules and functions for implementing common design patterns.
 * [Cardano Capture The Flag](https://github.com/vacuumlabs/cardano-ctf) ⭐ 36 | 🐛 5 | 🌐 TypeScript | 📅 2026-06-28 - A game where Cardano developers and enthusiasts can try to exploit purposely vulnerable smart contracts and learn about the most common security issues and how to prevent them.
 * [Gift Card NextJS](https://github.com/adalicious/aiken-gift-card) ⭐ 8 | 🐛 3 | 🌐 TypeScript | 📅 2023-04-27 - A similar gift card example but with NextJS
@@ -118,4 +118,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._

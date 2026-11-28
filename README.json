@@ -254,7 +254,7 @@
                 "id": 774261673,
                 "language": "Gleam",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T09:15:17Z",
+                "last_commit": "2026-11-28T05:08:06Z",
                 "open_issues": 5,
                 "owner": "sidan-lab",
                 "repo": "vodka",
@@ -658,8 +658,8 @@
             "id": 499363940,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T13:21:01Z",
-            "open_issues": 83,
+            "last_commit": "2026-11-28T15:25:03Z",
+            "open_issues": 80,
             "owner": "MeshJS",
             "repo": "mesh",
             "stars": 273,
@@ -881,7 +881,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:04:55.835Z",
+    "last_updated": "2026-11-28T17:40:15.691Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of Aiken libraries, dapps, and resources",
